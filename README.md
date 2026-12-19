@@ -85,6 +85,7 @@
 | [0088-merge-sorted-array](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
@@ -98,6 +99,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -187,6 +189,7 @@
 | [0061-rotate-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
@@ -206,6 +209,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -214,6 +218,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
