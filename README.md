@@ -148,6 +148,7 @@
 | [0110-balanced-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -158,6 +159,7 @@
 | [0110-balanced-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -174,6 +176,7 @@
 | [0110-balanced-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Sliding Window
 |  |
 | ------- |
@@ -247,4 +250,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Akanksha-kumari417/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
